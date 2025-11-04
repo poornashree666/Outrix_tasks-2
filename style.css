@@ -1,0 +1,65 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f9fbff;
+  color: #333;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-size: 1.5rem;
+}
+.nav-link {
+  color: #555 !important;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: #007bff !important;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #0d6efd, #20c997);
+  height: 90vh;
+  padding: 0 20px;
+}
+.hero h1 {
+  font-size: 2.8rem;
+}
+.hero p {
+  opacity: 0.9;
+}
+
+/* Services Section */
+.service-card {
+  border: none;
+  border-radius: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(13, 110, 253, 0.15);
+}
+.icon-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  margin: 0 auto;
+}
+
+/* CTA Section */
+.cta {
+  background: linear-gradient(120deg, #20c997, #0d6efd);
+}
+
+/* Footer */
+footer {
+  background: #fff;
+  font-size: 0.9rem;
+  border-top: 1px solid #eee;
+}
